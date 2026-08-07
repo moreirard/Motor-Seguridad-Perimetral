@@ -1,4 +1,4 @@
-# **🚨 Centro de Operaciones de Ciberdefensa (COC) 🌐**
+# **🚨 Sistema de Inspección de Tráfico de Red (SITR) - Motor de Seguridad Perimetral (COC) 🌐**
 
 ### **📝 Instrucciones de Entrega y Configuración del Repositorio**
 
